@@ -1,0 +1,17 @@
+name: project-007-polling-gate-voltage
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - ipykernel
+  - pytest
+  - ruff
+  - pip
